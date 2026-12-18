@@ -1,0 +1,71 @@
+go.mod
+  s_764abf49f1aafc::t_03ea3e5f6891ee 17
+test/cel-validation/backendtrafficpolicy_test.go
+  s_764abf49f1aafc::t_92332b553587b2 6598-6696
+api/v1alpha1/fault_injection.go
+  s_764abf49f1aafc::t_a16bf999f3cc82 45,65-93
+api/v1alpha1/zz_generated.deepcopy.go
+  s_764abf49f1aafc::t_26327425760370 4138-4142,4155-4179
+charts/gateway-crds-helm/templates/generated/gateway.envoyproxy.io_backendtrafficpolicies.yaml
+  s_764abf49f1aafc::t_b917e2effb2a6d 880-976,984-990
+charts/gateway-helm/charts/crds/crds/generated/gateway.envoyproxy.io_backendtrafficpolicies.yaml
+  s_764abf49f1aafc::t_0f59c038891dc2 879-975,983-989
+examples/extension-server/go.mod
+  s_764abf49f1aafc::t_e69a582ff24a79 8
+examples/extension-server/go.sum
+  s_764abf49f1aafc::t_0f816673453d2a 26-27
+examples/simple-extension-server/go.mod
+  s_764abf49f1aafc::t_40c8d7fc580a12 7
+examples/simple-extension-server/go.sum
+  s_764abf49f1aafc::t_6ada92b6a82d4f 7-8
+go.sum
+  s_764abf49f1aafc::t_e094244d222144 164-165
+internal/gatewayapi/backendtrafficpolicy.go
+  s_764abf49f1aafc::t_07bc184f47d42d 3009-3023
+internal/gatewayapi/backendtrafficpolicy_test.go
+  s_764abf49f1aafc::t_2378e224f73c9a 4229-4260
+internal/ir/xds.go
+  s_764abf49f1aafc::t_83af2238135ef8 2207-2208
+internal/ir/zz_generated.deepcopy.go
+  s_764abf49f1aafc::t_d7e7cd14ff4db3 2172-2178
+internal/xds/extensions/extensions.gen.go
+  s_764abf49f1aafc::t_c949acc2c8fe1b 183,185,217,275,277,310,322,341,348,358,361,367,371,406
+internal/xds/translator/fault.go
+  s_764abf49f1aafc::t_ad996b4e15901a 158-160
+internal/xds/translator/testdata/in/xds-ir/fault-injection.yaml
+  s_764abf49f1aafc::t_66fd40e7de9619 18-28,80-90
+internal/xds/translator/testdata/out/xds-ir/fault-injection.routes.yaml
+  s_764abf49f1aafc::t_c1c6138455fe7a 23-30,81-88
+release-notes/current/new_features/fault-injection-abort-response-headers.md
+  s_764abf49f1aafc::t_898da6ce652730 1
+site/content/en/latest/api/extension_types.md
+  s_764abf49f1aafc::t_9789d85b0f7867 2879-2894
+site/content/en/latest/tasks/traffic/fault-injection.md
+  s_764abf49f1aafc::t_adc06897718f2d 14-15,50-56,134-140
+test/go.mod
+  s_764abf49f1aafc::t_99d9af80de91ad 13
+test/go.sum
+  s_764abf49f1aafc::t_2728ab89dbd2a6 195-196
+test/helm/gateway-crds-helm/all.out.yaml
+  s_764abf49f1aafc::t_991cceafddcfd3 28169-28265,28273-28279
+test/helm/gateway-crds-helm/e2e.out.yaml
+  s_764abf49f1aafc::t_15201a6a08501f 1476-1572,1580-1586
+test/helm/gateway-crds-helm/envoy-gateway-crds.out.yaml
+  s_764abf49f1aafc::t_f77b97e3630d22 1476-1572,1580-1586
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "e76b76dd8097208ec2be91c25dadae30fce6ef27",
+  "prompts": {},
+  "sessions": {
+    "s_764abf49f1aafc": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "ed065739-cae3-4a0b-9c91-2aa558c9c850",
+        "model": "unknown"
+      },
+      "human_author": "Diego Sepúlveda Blanco <diegosb@inditex.com>"
+    }
+  }
+}

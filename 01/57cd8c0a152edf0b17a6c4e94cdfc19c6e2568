@@ -1,0 +1,23 @@
+internal/gatewayapi/backendtrafficpolicy.go
+  s_6df1359923c7cc::t_5a471708a18b35 2097-2101,2981-2994
+internal/gatewayapi/backendtrafficpolicy_test.go
+  s_6df1359923c7cc::t_332d54299fa576 4261-4287
+site/content/en/latest/tasks/traffic/fault-injection.md
+  s_6df1359923c7cc::t_f0fffddffa6f13 16-17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "0157cd8c0a152edf0b17a6c4e94cdfc19c6e2568",
+  "prompts": {},
+  "sessions": {
+    "s_6df1359923c7cc": {
+      "agent_id": {
+        "tool": "github-copilot",
+        "id": "s_6df1359923c7cc",
+        "model": "unknown"
+      },
+      "human_author": "Diego Sepúlveda Blanco <diegosb@inditex.com>"
+    }
+  }
+}
